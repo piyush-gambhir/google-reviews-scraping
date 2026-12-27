@@ -49,21 +49,6 @@
         </nav>
         <div class="pitch">
           <div>
-            <small
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m18 16 4-4-4-4" />
-                <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" /></svg
-              >Local data tool · Open source</small
-            >
             <h1>A local archive of place reviews</h1>
             <p>
               Collect available Google Maps reviews in SQLite, resume
@@ -101,95 +86,11 @@
               ></a>
             </div>
           </div>
-          <div
-            role="group"
-            class="showcase terminal"
-            aria-label="Interactive preview"
-          >
-            <div class="surface">
-              <div class="chrome">
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path
-                    d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
-                  />
-                  <path
-                    d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"
-                  /></svg
-                ><strong>grscraper</strong><small>Sample</small>
-              </div>
-              <div class="stage" aria-live="polite">
-                <div class="scene">
-                  <small
-                    ><svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 19h8" />
-                      <path d="m4 17 6-6-6-6" />
-                    </svg>
-                    CSV</small
-                  ><b>Spreadsheet</b><code>rating,place</code
-                  ><code><em>›</em> 5,North Street Café</code>
-                </div>
-                <div class="scene" hidden>
-                  <small
-                    ><svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 19h8" />
-                      <path d="m4 17 6-6-6-6" />
-                    </svg>
-                    JSON</small
-                  ><b>Single document</b><code>An array of reviews</code
-                  ><code><em>›</em> [{ &quot;rating&quot;: 5 }]</code>
-                </div>
-                <div class="scene" hidden>
-                  <small
-                    ><svg
-                      aria-hidden="true"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    >
-                      <path d="M12 19h8" />
-                      <path d="m4 17 6-6-6-6" />
-                    </svg>
-                    NDJSON</small
-                  ><b>Line by line</b><code>One record per line</code
-                  ><code><em>›</em> { &quot;rating&quot;: 5 }</code>
-                </div>
-              </div>
-              <div class="switch" role="group" aria-label="Preview options">
-                <button aria-pressed="true">CSV</button
-                ><button aria-pressed="false">JSON</button
-                ><button aria-pressed="false">NDJSON</button>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
+      <a class="print-scene" href="#preview"
+        ><span><strong>Place reviews</strong>Try the preview</span></a
+      >
       <div class="partners">
         <span
           ><img
@@ -219,12 +120,117 @@
       </div>
     </header>
     <main class="wrap">
-      <div class="story">
-        <h2>Plan a resumable export</h2>
-        <p>
-          Choose an output format for the same example record. SQLite keeps the
-          collection state between runs so an interrupted session can resume.
-        </p>
+      <div id="preview">
+        <div class="story">
+          <small
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" /></svg
+            >Local data tool · Open source</small
+          >
+          <h2>Plan a resumable export</h2>
+          <p>
+            Choose an output format for the same example record. SQLite keeps
+            the collection state between runs so an interrupted session can
+            resume.
+          </p>
+        </div>
+        <div
+          role="group"
+          class="showcase terminal"
+          aria-label="Interactive preview"
+        >
+          <div class="surface">
+            <div class="chrome">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
+                />
+                <path
+                  d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"
+                /></svg
+              ><strong>grscraper</strong><small>Sample</small>
+            </div>
+            <div class="stage" aria-live="polite">
+              <div class="scene">
+                <small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 19h8" />
+                    <path d="m4 17 6-6-6-6" />
+                  </svg>
+                  CSV</small
+                ><b>Spreadsheet</b><code>rating,place</code
+                ><code><em>›</em> 5,North Street Café</code>
+              </div>
+              <div class="scene" hidden>
+                <small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 19h8" />
+                    <path d="m4 17 6-6-6-6" />
+                  </svg>
+                  JSON</small
+                ><b>Single document</b><code>An array of reviews</code
+                ><code><em>›</em> [{ &quot;rating&quot;: 5 }]</code>
+              </div>
+              <div class="scene" hidden>
+                <small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 19h8" />
+                    <path d="m4 17 6-6-6-6" />
+                  </svg>
+                  NDJSON</small
+                ><b>Line by line</b><code>One record per line</code
+                ><code><em>›</em> { &quot;rating&quot;: 5 }</code>
+              </div>
+            </div>
+            <div class="switch" role="group" aria-label="Preview options">
+              <button aria-pressed="true">CSV</button
+              ><button aria-pressed="false">JSON</button
+              ><button aria-pressed="false">NDJSON</button>
+            </div>
+          </div>
+        </div>
       </div>
       <section id="examples">
         <div>
