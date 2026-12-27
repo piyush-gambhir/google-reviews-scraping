@@ -38,19 +38,14 @@
             href="https://github.com/piyush-gambhir/google-reviews-scraping#readme"
             >Docs</a
           ><a href="https://github.com/piyush-gambhir/google-reviews-scraping"
-            >GitHub
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.8"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M7 7h10v10" />
-              <path d="M7 17 17 7" /></svg
-          ></a>
+            ><img
+              class="mark"
+              src="brands/github.png"
+              alt=""
+              width="24"
+              height="24"
+            />GitHub</a
+          >
         </nav>
         <div class="pitch">
           <div>
@@ -66,9 +61,8 @@
               >
                 <path d="m18 16 4-4-4-4" />
                 <path d="m6 8-4 4 4 4" />
-                <path d="m14.5 4-5 16" />
-              </svg>
-              Open source</small
+                <path d="m14.5 4-5 16" /></svg
+              >Local data tool · Open source</small
             >
             <h1>A local archive of place reviews</h1>
             <p>
@@ -107,46 +101,134 @@
               ></a>
             </div>
           </div>
-          <div class="art">
-            <div class="tile">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path
-                  d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
-                />
-                <path
-                  d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"
-                />
-              </svg>
-            </div>
-            <div class="badge">
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 6 9 17l-5-5" /></svg
-              >Import
+          <div
+            role="group"
+            class="showcase terminal"
+            aria-label="Interactive preview"
+          >
+            <div class="surface">
+              <div class="chrome">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"
+                  />
+                  <path
+                    d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"
+                  /></svg
+                ><strong>grscraper</strong><small>Sample</small>
+              </div>
+              <div class="stage" aria-live="polite">
+                <div class="scene">
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 19h8" />
+                      <path d="m4 17 6-6-6-6" />
+                    </svg>
+                    CSV</small
+                  ><b>Spreadsheet</b><code>rating,place</code
+                  ><code><em>›</em> 5,North Street Café</code>
+                </div>
+                <div class="scene" hidden>
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 19h8" />
+                      <path d="m4 17 6-6-6-6" />
+                    </svg>
+                    JSON</small
+                  ><b>Single document</b><code>An array of reviews</code
+                  ><code><em>›</em> [{ &quot;rating&quot;: 5 }]</code>
+                </div>
+                <div class="scene" hidden>
+                  <small
+                    ><svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M12 19h8" />
+                      <path d="m4 17 6-6-6-6" />
+                    </svg>
+                    NDJSON</small
+                  ><b>Line by line</b><code>One record per line</code
+                  ><code><em>›</em> { &quot;rating&quot;: 5 }</code>
+                </div>
+              </div>
+              <div class="switch" role="group" aria-label="Preview options">
+                <button aria-pressed="true">CSV</button
+                ><button aria-pressed="false">JSON</button
+                ><button aria-pressed="false">NDJSON</button>
+              </div>
             </div>
           </div>
         </div>
       </div>
+      <div class="partners">
+        <span
+          ><img
+            class="mark"
+            src="brands/maps.png"
+            alt=""
+            width="24"
+            height="24"
+          />Google Maps</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/google.png"
+            alt=""
+            width="24"
+            height="24"
+          />Google</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/python.png"
+            alt=""
+            width="24"
+            height="24"
+          />Python</span
+        >
+      </div>
     </header>
     <main class="wrap">
+      <div class="story">
+        <h2>Plan a resumable export</h2>
+        <p>
+          Choose an output format for the same example record. SQLite keeps the
+          collection state between runs so an interrupted session can resume.
+        </p>
+      </div>
       <section id="examples">
         <div>
-          <h2>How it works</h2>
+          <h2>Walkthrough</h2>
           <div class="choices" role="group" aria-label="Examples">
             <button aria-controls="panel-0" aria-pressed="true">Import</button
             ><button aria-controls="panel-1" aria-pressed="false">
@@ -205,6 +287,100 @@
           </button>
         </div>
       </section>
+      <section class="notes">
+        <div>
+          <h2>Common questions</h2>
+          <a
+            href="https://github.com/piyush-gambhir/google-reviews-scraping#readme"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5v16" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+              />
+            </svg>
+            Project guide
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              Which inputs work?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Start with a CSV containing a value column. Use business names,
+              Google Maps URLs or place IDs for the rows.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Where is the export saved?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              The local export command writes timestamped files under
+              data/exports. Keep the data directory between runs.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Why are some reviews missing?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              The source can withhold reviews or change what it makes available.
+              Treat results as the retrievable sample and respect access and
+              data-use restrictions.
+            </p>
+          </details>
+        </div>
+      </section>
     </main>
     <footer>
       <div class="wrap">
@@ -243,6 +419,10 @@
             <path d="M7 7h10v10" />
             <path d="M7 17 17 7" /></svg
         ></a>
+      </div>
+      <div class="credit">
+        Independent project. Product names and logos belong to their respective
+        owners. <a href="brands/sources.md">Logo sources</a>
       </div>
     </footer>
   </body>
