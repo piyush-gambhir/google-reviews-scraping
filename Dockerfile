@@ -5,7 +5,7 @@
 
 
 
-FROM mcr.microsoft.com/playwright/python:v1.65.3-resolute
+FROM mcr.microsoft.com/playwright/python:v1.66.1-resolute
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
